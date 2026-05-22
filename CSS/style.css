@@ -1,0 +1,60 @@
+body {
+  scroll-behavior: smooth;
+}
+
+/* Animaciones de entrada */
+section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover */
+.project img {
+  transition: transform 0.5s ease;
+}
+
+.project:hover img {
+  transform: scale(1.05);
+}
+
+/* Navbar */
+#navbar {
+  background: transparent;
+}
+
+/* Navbar scroll */
+#navbar.scrolled {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+input:focus,
+textarea:focus {
+  box-shadow: 0 0 25px rgba(255,255,255,0.08);
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.profile-float {
+  animation: float 6s ease-in-out infinite;
+}
